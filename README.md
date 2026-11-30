@@ -17,7 +17,8 @@
 `31-aug-2026, alpine linux 3.24.1, dnscrypt-proxy 2.1.18-r0`  
 `08-sep-2026, alpine linux 3.24.1, dnscrypt-proxy 2.1.18-r1`  
 `10-oct-2026, alpine linux 3.24.2, dnscrypt-proxy 2.1.18-r1`  
-`25-oct-2026, alpine linux 3.24.3, dnscrypt-proxy 2.1.18-r2`
+`25-oct-2026, alpine linux 3.24.3, dnscrypt-proxy 2.1.18-r2`  
+`30-nov-2026, alpine linux 3.24.4, dnscrypt-proxy 2.1.18-r2`
 
 ### 🛠️ Особенности dockerfile, изменения в конфигурации
 При сборке в файл `/etc/dnscrypt-proxy/dnscrypt-proxy.toml` внесены следующие правки:
@@ -54,7 +55,8 @@ set servers=10.0.0.2
 
 ### 🏷️ Список обновлений  
 `10-oct-2026, alpine linux 3.24.2, python 3.13`  
-`25-oct-2026, alpine linux 3.24.3, python 3.13`
+`25-oct-2026, alpine linux 3.24.3, python 3.13`  
+`30-nov-2026, alpine linux 3.24.4, python 3.13`
 
 Используется оригинальный код PyKMS из репозитория `https://github.com/itsarts1/PyKMS`  
 В `server.py` внесены изменения, позволяющие контейнеру корректно останавливаться по сигналу SIGTERM.
@@ -95,7 +97,8 @@ set domain=home.arpa. [find where address=192.168.88.0/24]
 `09-aug-2026, alpine linux 3.24.1, amneziawg-go 3.0.20260805`  
 `15-aug-2026, alpine linux 3.24.1, amneziawg-go 3.1.20260814`  
 `10-oct-2026, alpine linux 3.24.2, amneziawg-go 3.1.20260828`  
-`25-oct-2026, alpine linux 3.24.3, amneziawg-go 3.1.20260828`
+`25-oct-2026, alpine linux 3.24.3, amneziawg-go 3.1.20260828`  
+`30-nov-2026, alpine linux 3.24.4, amneziawg-go 3.1.20261116`
 
 ### 🛠️ Особенности dockerfile и конфигурации
 В dockerfile производится клонирование и сборка:  
