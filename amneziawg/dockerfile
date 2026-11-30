@@ -42,8 +42,4 @@ EOF
 
 RUN chmod +x /entrypoint.sh
 
-## RouterOS 7.20
-# RUN apk add --no-cache iptables-legacy
-# RUN ln -sf /usr/sbin/iptables-legacy /usr/sbin/iptables
-
 ENTRYPOINT ["/entrypoint.sh"]
