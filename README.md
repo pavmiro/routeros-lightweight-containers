@@ -128,9 +128,6 @@ wait $!
 ```
 Файл конфигурации располагается в `/awg.conf`, который вы можете или создать самостоятельно `vi awg.conf` или добавить в `mounts`
 
-> [!WARNING]
-> В  AmneziaWG 3.0+ появились новые параметры. Параметр `HeaderProtectionKey` не работает в RouterOS.
-
 ### 🚀 Пример использования
 ```routeros
 /interface veth
